@@ -40,7 +40,7 @@ My professional background includes production work at Quaker Windows & Doors, c
 
 ## Let’s connect
 
-[LinkedIn]([https://github.com/your-username](https://www.linkedin.com/in/hunter-byerley-a08024239/)) · [Email](mailto:hunterbyerley57@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/hunter-byerley-a08024239/)) · [Email](mailto:hunterbyerley57@gmail.com)
 
 Based in Missouri, United States. Open to opportunities to grow in web and software development.
 
