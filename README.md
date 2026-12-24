@@ -1,47 +1,41 @@
 # Hunter Byerley
 
-**Aspiring Full Stack Developer · VetBoss Full Stack Developer coursework**
+**Front-End Developer in training · HTML · CSS · JavaScript**
 
-I’m a reliable, detail-oriented professional transitioning into software development. I’m currently studying JavaScript through VetBoss after completing HTML and CSS certificate training through CoITB. My background spans military service, aircraft maintenance, manufacturing, and customer focused work, where I built strong habits around accountability, precision, teamwork, and problem solving.
+I am a U.S. Army veteran and former aircraft mechanic moving into software development. I am in the VetBoss Full Stack Developer program and hold an HTML & CSS certificate from CoITB. I build small, working web projects and study JavaScript every week.
 
-I’m developing my skills through coursework and hands-on projects, and I’m looking for opportunities to grow as a developer while contributing a strong work ethic and a willingness to learn.
+Based in Missouri. Open to entry-level web developer roles, internships, and apprenticeships.
 
-## What I bring
+## Projects
 
-- **Web development:** HTML, CSS, and JavaScript (currently studying)
-- **Problem solving:** Debugging, careful inspection, and practical troubleshooting
-- **Leadership and teamwork:** Army leadership experience, mentoring, and cross-team collaboration
-- **Quality and safety:** Attention to detail, quality control, and safety focused work
-- **Hands-on experience:** Manufacturing and assembly, aircraft sheet metal, maintenance, and blueprint reading
+| Project | What it does | Tech | Links |
+| --- | --- | --- | --- |
+| Vintage Barbershop Website | Responsive site with service cards and an interactive appointment calendar. Visitors pick a date and time and get a booking confirmation. | HTML5, CSS Grid, Flexbox, JavaScript | [Code](https://github.com/hunterbyerley/Barber-Website) · [Live demo](https://hunterbyerley.github.io/Barber-Website/) |
+| Basic Website Project | Multi-section site built for my web development coursework. | HTML, CSS, JavaScript | [Code](https://github.com/hunterbyerley/Basic-Website-Project) |
+| JavaScript Coursework | Weekly exercises on variables, functions, conditionals, and debugging, plus a debugging guide and a glossary. | JavaScript | [Code](https://github.com/hunterbyerley/JS-Learning-Dec2026) |
 
-## Selected work
+## Skills
 
-| Project | What I’m building | Status |
-| --- | --- | --- |
-| Barbershop Website | A website for a barbershop, currently in development. | In progress |
-| Basic Website Project | A multi-section website using HTML and JavaScript as part of my web development coursework. | In progress |
-| JavaScript Coursework | Exercises in JavaScript fundamentals, including variables, functions, conditionals, and debugging. | In progress |
+- **Front end:** HTML5, CSS3, responsive layout, CSS Grid, Flexbox
+- **JavaScript:** variables, functions, conditionals, DOM updates, basic form validation
+- **Tools:** Git, GitHub, VS Code
 
-## Where I’m headed
+## What I bring from my past work
 
-I’m pursuing full stack developer training through VetBoss and currently focusing on JavaScript. I’m building on my HTML and CSS foundation by practicing through coursework and personal projects, with the goal of moving into a software development career.
+- **Discipline and ownership:** U.S. Army Vehicle Commander and Company Arms Room NCOIC. I led teams, mentored Soldiers, and kept accountability for high-value equipment.
+- **Precision:** Aircraft mechanic work at Textron Aviation, plus manufacturing at Quaker Windows & Doors. My work had to be exact and safe.
+- **Teamwork and service:** Coaching, kitchen, and maintenance work at Calo Programs.
 
-## Education & certifications
+## Education and certifications
 
-| Program or certification | Details |
+| Program | Details |
 | --- | --- |
-| VetBoss | Full Stack Developer coursework - in progress; currently studying JavaScript |
+| VetBoss | Full Stack Developer coursework, in progress; studying JavaScript |
 | CoITB | HTML & CSS Certificate |
-| Eisenhower High School | High School Diploma, 2018 |
+| Eisenhower High School | Diploma, 2018 |
 
-## Experience
+## Contact
 
-My professional background includes production work at Quaker Windows & Doors, coaching, kitchen, and maintenance work at Calo Programs, aircraft mechanic work at Textron Aviation, and service in the U.S. Army. In the Army, I advanced to Vehicle Commander and later served as Company Arms Room NCOIC, leading and mentoring Soldiers and maintaining accountability for valuable equipment.
-
-## Let’s connect
-
-[LinkedIn](https://www.linkedin.com/in/hunter-byerley-a08024239/) · [Email](mailto:hunterbyerley57@gmail.com)
-
-Based in Missouri, United States. Open to opportunities to grow in web and software development.
-
-
+- GitHub: [github.com/hunterbyerley](https://github.com/hunterbyerley)
+- LinkedIn: [linkedin.com/in/hunter-byerley-a08024239](https://www.linkedin.com/in/hunter-byerley-a08024239/)
+- Email: [hunterbyerley57@gmail.com](mailto:hunterbyerley57@gmail.com)
